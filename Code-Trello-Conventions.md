@@ -5,7 +5,7 @@
 - Als een user story “geblocked” wordt door een andere user story / subtask word dat in de beschrijving aangegeven als “BLOCKED BY: {user story}”
 - Iedere user story heeft een “Author” nodig in de beschrijving (degene die de userstory heeft aangemaakt of zal oppakken)
 
-## Git conventions:
+### Git conventions:
 - Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
 - Als er aan een user story gewerkt gaat worden wordt er een branch voor aangemaakt.
 - Branches worden gemerged met de main branch als het voldoet aan de “Definition of Done”
