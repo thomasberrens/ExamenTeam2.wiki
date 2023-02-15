@@ -1,3 +1,4 @@
 ### Visual sheets:
-We streven ernaar om voor iedere feature branch een visual sheet te maken van wat er gemaakt is.
-Deze link je in deze wiki aan de feature die je hebt gemaakt.
+Individueel- Hiervoor is het nodig om visuele sheets te laten zien van de technische/functioneel onderwerp en/of uitwerking aan de klant en zowel in onze documentatie op GitHub. 
+Een Functioneel ontwerp en een technische ontwerp helpt het voor de klant om het beter te snappen en voor ons om het duidelijk te begrijpen waarmee wij bezig zijn.
+
