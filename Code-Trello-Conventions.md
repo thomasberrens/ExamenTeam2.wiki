@@ -1,0 +1,12 @@
+### User story conventions:
+- Iedere user story word aangegeven als “As a player, …”, “As a developer, …”
+- Iedere user story heeft een criteria van wat de user story moet bevatten (je mag dit ook zien als subtasks)
+- Een user story heeft een label die de prioriteit aangeeft.
+- Als een user story “geblocked” wordt door een andere user story / subtask word dat in de beschrijving aangegeven als “BLOCKED BY: {user story}”
+- Iedere user story heeft een “Author” nodig in de beschrijving (degene die de userstory heeft aangemaakt of zal oppakken)
+
+## Git conventions:
+- Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
+- Als er aan een user story gewerkt gaat worden wordt er een branch voor aangemaakt.
+- Branches worden gemerged met de main branch als het voldoet aan de “Definition of Done”
+- Iedere branch wordt gechecked dmv een pull request voordat het naar de main branch gaat, de pull request wordt altijd gedaan door een andere developer.
